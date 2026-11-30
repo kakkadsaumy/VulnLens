@@ -1,0 +1,14 @@
+# 1) Install PyTorch FIRST from https://pytorch.org (pick your OS and CUDA version; RTX 50-series needs CUDA 12.8 or newer)
+# 2) then: pip install -r requirements.txt
+transformers
+streamlit>=1.50
+requests
+pandas
+numpy
+scikit-learn
+pyarrow
+joblib
+matplotlib
+# only for the Review 2 data-preparation script (vulnlens_review2.py):
+datasketch
+tabulate
