@@ -1,0 +1,3 @@
+group,functions,vulnerable,prevalence,TF-IDF,TF-IDF abstract,UniXcoder Review2,UniXcoder 512,UniXcoder final,UniXcoder abstract,Rule-based (Java),Ensemble (TF-IDF 0.4 / UniXcoder final 0.6)
+<= 512 tokens,24495,797,0.033,0.058,0.06,0.059,0.066,0.065,0.056,0.04,0.066
+> 512 tokens,6968,958,0.137,0.218,0.218,0.221,0.218,0.217,0.205,0.161,0.227

@@ -1,0 +1,30 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.6161668096458749,
+    "val_pr_auc": 0.13737179007579856,
+    "minutes": 20.60477026303609,
+    "partial": false
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.5755044355958048,
+    "val_pr_auc": 0.1425085560819565,
+    "minutes": 41.22819583415985,
+    "partial": false
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.526881214611037,
+    "val_pr_auc": 0.13728436482662199,
+    "minutes": 61.95400655269623,
+    "partial": false
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.46426182822889756,
+    "val_pr_auc": 0.12502685272539035,
+    "minutes": 82.7409580985705,
+    "partial": false
+  }
+]

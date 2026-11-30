@@ -1,0 +1,16 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.591753770172037,
+    "val_pr_auc": 0.1480327211918192,
+    "minutes": 29.77342351277669,
+    "partial": false
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.4884579527185324,
+    "val_pr_auc": 0.15016467469761596,
+    "minutes": 59.89920662641525,
+    "partial": false
+  }
+]

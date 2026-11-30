@@ -1,0 +1,57 @@
+Model,reviewed_top,precision,recall
+TF-IDF,0.5%,0.312,0.028
+TF-IDF,1.0%,0.289,0.052
+TF-IDF,2.0%,0.253,0.091
+TF-IDF,5.0%,0.209,0.187
+TF-IDF,10.0%,0.178,0.319
+TF-IDF,20.0%,0.143,0.511
+TF-IDF,30.0%,0.116,0.622
+TF-IDF abstract,0.5%,0.287,0.026
+TF-IDF abstract,1.0%,0.283,0.051
+TF-IDF abstract,2.0%,0.273,0.098
+TF-IDF abstract,5.0%,0.232,0.208
+TF-IDF abstract,10.0%,0.187,0.334
+TF-IDF abstract,20.0%,0.14,0.5
+TF-IDF abstract,30.0%,0.118,0.636
+UniXcoder Review2,0.5%,0.102,0.009
+UniXcoder Review2,1.0%,0.216,0.039
+UniXcoder Review2,2.0%,0.235,0.084
+UniXcoder Review2,5.0%,0.205,0.184
+UniXcoder Review2,10.0%,0.174,0.312
+UniXcoder Review2,20.0%,0.136,0.488
+UniXcoder Review2,30.0%,0.118,0.637
+UniXcoder 512,0.5%,0.096,0.009
+UniXcoder 512,1.0%,0.232,0.042
+UniXcoder 512,2.0%,0.251,0.09
+UniXcoder 512,5.0%,0.204,0.183
+UniXcoder 512,10.0%,0.176,0.316
+UniXcoder 512,20.0%,0.143,0.513
+UniXcoder 512,30.0%,0.121,0.652
+UniXcoder final,0.5%,0.083,0.007
+UniXcoder final,1.0%,0.225,0.04
+UniXcoder final,2.0%,0.245,0.088
+UniXcoder final,5.0%,0.212,0.19
+UniXcoder final,10.0%,0.172,0.308
+UniXcoder final,20.0%,0.145,0.52
+UniXcoder final,30.0%,0.122,0.654
+UniXcoder abstract,0.5%,0.318,0.028
+UniXcoder abstract,1.0%,0.289,0.052
+UniXcoder abstract,2.0%,0.256,0.092
+UniXcoder abstract,5.0%,0.209,0.187
+UniXcoder abstract,10.0%,0.177,0.318
+UniXcoder abstract,20.0%,0.141,0.507
+UniXcoder abstract,30.0%,0.118,0.635
+Rule-based (Java),0.5%,0.21,0.019
+Rule-based (Java),1.0%,0.21,0.038
+Rule-based (Java),2.0%,0.175,0.063
+Rule-based (Java),5.0%,0.138,0.124
+Rule-based (Java),10.0%,0.108,0.194
+Rule-based (Java),20.0%,0.078,0.281
+Rule-based (Java),30.0%,0.07,0.378
+Ensemble (TF-IDF 0.4 / UniXcoder final 0.6),0.5%,0.242,0.022
+Ensemble (TF-IDF 0.4 / UniXcoder final 0.6),1.0%,0.283,0.051
+Ensemble (TF-IDF 0.4 / UniXcoder final 0.6),2.0%,0.261,0.093
+Ensemble (TF-IDF 0.4 / UniXcoder final 0.6),5.0%,0.219,0.196
+Ensemble (TF-IDF 0.4 / UniXcoder final 0.6),10.0%,0.182,0.325
+Ensemble (TF-IDF 0.4 / UniXcoder final 0.6),20.0%,0.143,0.512
+Ensemble (TF-IDF 0.4 / UniXcoder final 0.6),30.0%,0.125,0.671

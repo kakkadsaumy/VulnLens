@@ -1,0 +1,83 @@
+{
+  "model": "UniXcoder fine-tuned",
+  "config": {
+    "data": "C:\\vulnlens\\data",
+    "out": "C:\\vulnlens\\runs\\l1_abs_ht512_e4",
+    "model_name": "microsoft/unixcoder-base",
+    "max_len": 512,
+    "trunc": "headtail",
+    "abstract": true,
+    "epochs": 4,
+    "bs": 8,
+    "grad_accum": 2,
+    "eval_bs": 32,
+    "lr": 2e-05,
+    "neg_ratio": 4.0,
+    "max_train": null,
+    "val_max": 10000,
+    "stop_after_min": 170.0,
+    "grad_ckpt": false,
+    "resume": true,
+    "seed": 42,
+    "smoke": false
+  },
+  "train_rows": 66540,
+  "train_pos": 13308,
+  "train_neg": 53232,
+  "val": {
+    "n": 31618,
+    "prevalence": 0.05458915807451452,
+    "pr_auc": 0.13354028098687676,
+    "roc_auc": 0.7159323874949433,
+    "threshold": 0.5928581357002258,
+    "precision": 0.15203315203315204,
+    "recall": 0.34009269988412516,
+    "f1": 0.2101306604617863,
+    "recall_top10": 0.2931633835457706,
+    "precision_top10": 0.16002530044275776,
+    "lift_top10": 2.931448406372604
+  },
+  "test": {
+    "n": 31463,
+    "prevalence": 0.05577980485014144,
+    "pr_auc": 0.15149489865089832,
+    "roc_auc": 0.7424725351445426,
+    "threshold": 0.5928581357002258,
+    "precision": 0.14309102815979044,
+    "recall": 0.498005698005698,
+    "f1": 0.22230700750349738,
+    "recall_top10": 0.31794871794871793,
+    "precision_top10": 0.17736808645899554,
+    "lift_top10": 3.1797903727973655
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6161668096458749,
+      "val_pr_auc": 0.13737179007579856,
+      "minutes": 20.60477026303609,
+      "partial": false
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5755044355958048,
+      "val_pr_auc": 0.1425085560819565,
+      "minutes": 41.22819583415985,
+      "partial": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.526881214611037,
+      "val_pr_auc": 0.13728436482662199,
+      "minutes": 61.95400655269623,
+      "partial": false
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.46426182822889756,
+      "val_pr_auc": 0.12502685272539035,
+      "minutes": 82.7409580985705,
+      "partial": false
+    }
+  ]
+}
