@@ -1,7 +1,6 @@
 # VulnLens
 
 Ranks C/C++ functions by how likely they are to contain a security vulnerability, so code reviewers read the riskiest functions first.
-Course project (AI application, Java course). Team: Null & Void (Saumy Kakkad, Arushee Chethna Dusoruth), VIT Mauritius.
 
 ## What is in here
 | Part | File | Language |
